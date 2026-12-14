@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gtm-product-signals"
+version = "0.1.0"
+description = "Replay capacity-constrained product-led sales decisions against commercial outcomes."
+requires-python = ">=3.11"
+dependencies = ["duckdb==1.4.4"]
+license = "Apache-2.0"
+readme = "README.md"
+
+[project.scripts]
+gtm-signals = "gtm_signals.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "playwright>=1.50"]
+
+[tool.setuptools]
+packages = ["gtm_signals", "gtm_signals.web"]
+
+[tool.setuptools.package-data]
+gtm_signals = ["*.sql", "web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

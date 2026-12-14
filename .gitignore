@@ -1,0 +1,13 @@
+.venv/
+.cache/
+.qa/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+build/
+dist/
+site/
+local/
+*.duckdb*
+.env*
+docs/research-and-proposal.md
