@@ -2,6 +2,7 @@
 
 import csv
 import json
+import os
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -14,7 +15,7 @@ AUDIT = "2026-08-15T09:00:00Z"
 
 def table(folder, name, columns, records):
     with (folder / f"{name}.csv").open("w", newline="", encoding="utf8") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator=os.linesep)
         writer.writerow(columns.split())
         writer.writerows(records)
 

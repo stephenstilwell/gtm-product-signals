@@ -1,5 +1,6 @@
 import csv
 import json
+import os
 
 import duckdb
 import pytest
@@ -17,7 +18,7 @@ def data(tmp_path):
 
 def append(data, name, *values):
     with (data / f"{name}.csv").open("a", newline="", encoding="utf8") as f:
-        csv.writer(f).writerow(values)
+        csv.writer(f, lineterminator=os.linesep).writerow(values)
 
 
 def selected(run, index, policy):
