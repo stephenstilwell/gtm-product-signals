@@ -53,3 +53,11 @@ python tests/browser.py
 ```
 
 Windows browser checks default to installed Chrome. Set `BROWSER_CHANNEL=chromium` to use Playwright Chromium. Pages deploys only the synthetic `site/index.html` generated in CI. Contribute a small synthetic counterexample, the decision you expect, and a regression test. Licensed under [Apache-2.0](LICENSE).
+
+---
+
+**Built by Stephen Stilwell**
+
+GTM Engineering · Product Storytelling · Commercial Systems
+
+[Website](https://stephenstilwell.com/) · [LinkedIn](https://www.linkedin.com/in/stilwellstephen/) · [GitHub](https://github.com/stephenstilwell) · [GTM Workbench](https://gtm-workbench-beta.vercel.app/)
